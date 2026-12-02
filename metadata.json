@@ -1,0 +1,8 @@
+{
+  "name": "SmashCast — Papan Skor Badminton Game 30 & OBS Overlay",
+  "description": "Aplikasi papan skor badminton sistem Game 30 real-time dengan integrasi langsung ke OBS Studio Browser Source untuk siaran pertandingan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
